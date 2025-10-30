@@ -3,8 +3,8 @@
 ## Summary
 RPG was created as the final assignment for Course CS 162, The Foundations of Computer Science II.
 
-COURSE DESCRIPTION
-Introduces some common algorithms for searching and sorting, the analysis of algorithm complexity, exception handling, and file.
+### COURSE DESCRIPTION
+Introduces common algorithms for searching and sorting, algorithmic complexity analysis, exception handling, and files.
 
 ### Version
 Original version, not loaded.
